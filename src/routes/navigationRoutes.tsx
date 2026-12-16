@@ -13,6 +13,9 @@ const Components = lazy(() =>
 const GettingStarted = lazy(() =>
     import('../pages/GettingStarted').then(({ GettingStarted }) => ({ default: GettingStarted })),
 );
+const Instalation = lazy(() =>
+    import('../pages/Instalation').then(({ Instalation }) => ({ default: Instalation })),
+);
 const Introduction = lazy(() =>
     import('../pages/Introduction').then(({ Introduction }) => ({ default: Introduction })),
 );
@@ -23,7 +26,8 @@ const NotFound = lazy(() =>
 export const navigationRoutes: _RouteDefinition[] = [
     { label: '', path: '', Element: App },
     { label: 'Introducción', path: '/', Element: Introduction },
-    { label: 'Getting Started', path: '/getting-started', Element: GettingStarted },
-    { label: 'Components', path: '/components', Element: Components },
-    { label: 'Components', path: '*', Element: NotFound },
+    { label: 'Comenzar', path: '/getting-started', Element: GettingStarted },
+    { label: 'Instalación', path: '/instalation', Element: Instalation },
+    { label: 'Componentes', path: '/components', Element: Components },
+    { label: '', path: '*', Element: NotFound },
 ];
