@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react';
 
 import { Link, NavLink, Outlet } from 'react-router-dom';
 import { Moon, PanelLeftClose, PanelLeftOpen, Sun } from 'lucide-react';
+
 import { navigationRoutes } from './routes/navigationRoutes';
 
 export const App = () => {
     const [sidebarOpen, setSidebarOpen] = useState(true);
+    const [, ...pageRoutes] = navigationRoutes;
     const [theme, setTheme] = useState<'light' | 'dark'>(() => {
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
@@ -41,7 +43,7 @@ export const App = () => {
                 </label>
 
                 <nav aria-label="Documentation">
-                    {navigationRoutes.map(({ label, path }) => (
+                    {pageRoutes.map(({ label, path }) => (
                         <NavLink
                             key={path}
                             to={path}
@@ -60,7 +62,7 @@ export const App = () => {
             </aside>
 
             <main
-                className={`px-6 py-12 md:px-12 ${sidebarOpen ? 'mx-auto max-w-3xl md:ml-64' : 'max-w-none'}`}>
+                className={`px-6 py-12 md:px-12 ${sidebarOpen ? 'mx-auto md:ml-64' : 'max-w-none'}`}>
                 <button
                     type="button"
                     onClick={() => setSidebarOpen((open) => !open)}

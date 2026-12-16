@@ -22,7 +22,7 @@ const NotFound = lazy(() =>
 
 export const navigationRoutes: _RouteDefinition[] = [
     { label: '', path: '', Element: App },
-    { label: 'Introduction', path: '/', Element: Introduction },
+    { label: 'Introducción', path: '/', Element: Introduction },
     { label: 'Getting Started', path: '/getting-started', Element: GettingStarted },
     { label: 'Components', path: '/components', Element: Components },
     { label: 'Components', path: '*', Element: NotFound },
