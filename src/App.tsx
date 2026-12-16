@@ -1,13 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Moon, PanelLeftClose, PanelLeftOpen, Sun } from 'lucide-react';
-import { Link, NavLink, Outlet } from 'react-router-dom';
 
-const navigation = [
-    { label: 'Introduction', to: '/' },
-    { label: 'Getting Started', to: '/getting-started' },
-    { label: 'Components', to: '/components' },
-    { label: 'API Reference', to: '/api-reference' },
-];
+import { Link, NavLink, Outlet } from 'react-router-dom';
+import { Moon, PanelLeftClose, PanelLeftOpen, Sun } from 'lucide-react';
+import { navigationRoutes } from './routes/navigationRoutes';
 
 export const App = () => {
     const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -46,11 +41,11 @@ export const App = () => {
                 </label>
 
                 <nav aria-label="Documentation">
-                    {navigation.map(({ label, to }) => (
+                    {navigationRoutes.map(({ label, path }) => (
                         <NavLink
-                            key={to}
-                            to={to}
-                            end={to === '/'}
+                            key={path}
+                            to={path}
+                            end={path === '/'}
                             className={({ isActive }) =>
                                 `mb-1 block rounded-md px-2 py-1.5 text-sm transition-colors ${
                                     isActive
