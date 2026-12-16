@@ -3,48 +3,12 @@ import {
     ArrowRight,
     AlertCircle,
     Check,
-    Clipboard,
-    ClipboardCheck,
     KeyRound,
     PackageCheck,
     Terminal,
 } from 'lucide-react';
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
-
-const CodePreview = ({ label, children }: { label: string; children: string }) => {
-    const [copied, setCopied] = useState(false);
-
-    const copyCode = async () => {
-        await navigator.clipboard.writeText(children);
-        setCopied(true);
-        window.setTimeout(() => setCopied(false), 2000);
-    };
-
-    return (
-        <div className="overflow-hidden rounded-md border border-slate-300 bg-white dark:border-slate-700 dark:bg-[#0d1117]">
-            <div className="flex items-center justify-between border-b border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-700 dark:bg-[#161b22]">
-                <span className="text-xs font-medium text-slate-700 dark:text-slate-300">
-                    {label}
-                </span>
-                <button
-                    type="button"
-                    onClick={copyCode}
-                    aria-label={copied ? 'Código copiado' : 'Copiar código'}
-                    className="rounded-md p-1.5 text-slate-600 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:text-slate-300 dark:hover:bg-slate-700">
-                    {copied ? (
-                        <ClipboardCheck aria-hidden="true" size={16} />
-                    ) : (
-                        <Clipboard aria-hidden="true" size={16} />
-                    )}
-                </button>
-            </div>
-            <pre className="m-0 overflow-x-auto bg-slate-50 p-4 text-sm leading-7 text-slate-800 dark:bg-[#0d1117] dark:text-[#e6edf3]">
-                <code>{children}</code>
-            </pre>
-        </div>
-    );
-};
+import { CodePreview } from '../components/CodePreview';
 
 export const GettingStarted = () => (
     <article>
@@ -209,7 +173,9 @@ export const GettingStarted = () => (
             </aside>
         </section>
 
-        <nav aria-label="Navegación de la documentación" className="flex flex-wrap justify-between gap-4 border-t border-slate-200 pt-6 dark:border-slate-800">
+        <nav
+            aria-label="Navegación de la documentación"
+            className="flex flex-wrap justify-between gap-4 border-t border-slate-200 pt-6 dark:border-slate-800">
             <Link
                 to="/"
                 className="inline-flex items-center gap-2 rounded-md font-medium text-indigo-700 hover:text-indigo-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-100 dark:focus-visible:outline-indigo-400">
