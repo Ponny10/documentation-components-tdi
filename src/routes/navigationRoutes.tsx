@@ -1,6 +1,6 @@
 import { lazy, type ComponentType, type LazyExoticComponent } from 'react';
 
-type _RouteDefinition = {
+export type _RouteDefinition = {
     label: string;
     path: string;
     Element: LazyExoticComponent<ComponentType>;
@@ -9,6 +9,16 @@ type _RouteDefinition = {
 const App = lazy(() => import('../App').then(({ App }) => ({ default: App })));
 const Components = lazy(() =>
     import('../pages/Components').then(({ Components }) => ({ default: Components })),
+);
+const TextComponent = lazy(() =>
+    import('../pages/components/TextDocumenationPage').then(({ TextDocumenationPage }) => ({
+        default: TextDocumenationPage,
+    })),
+);
+const ButtonComponent = lazy(() =>
+    import('../pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
+        default: ButtonDocumentationPage,
+    })),
 );
 const GettingStarted = lazy(() =>
     import('../pages/GettingStarted').then(({ GettingStarted }) => ({ default: GettingStarted })),
@@ -29,5 +39,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Comenzar', path: '/getting-started', Element: GettingStarted },
     { label: 'Instalación', path: '/instalation', Element: Instalation },
     { label: 'Componentes', path: '/components', Element: Components },
+    { label: 'Text', path: '/components/text', Element: TextComponent },
+    { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: '', path: '*', Element: NotFound },
 ];

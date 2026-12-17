@@ -1,13 +1,18 @@
 import { useEffect, useState } from 'react';
 
 import { Link, NavLink, Outlet } from 'react-router-dom';
-import { Moon, PanelLeftClose, PanelLeftOpen, Sun } from 'lucide-react';
+import { ChevronDown, Moon, PanelLeftClose, PanelLeftOpen, Sun } from 'lucide-react';
 
 import { navigationRoutes } from './routes/navigationRoutes';
 
 export const App = () => {
     const [sidebarOpen, setSidebarOpen] = useState(true);
     const [, ...pageRoutes] = navigationRoutes;
+    const componentRoutes = pageRoutes.filter(({ path }) => path.startsWith('/components/'));
+    const primaryRoutes = pageRoutes.filter(({ path }) => !path.startsWith('/components'));
+    const [componentsOpen, setComponentsOpen] = useState(() =>
+        window.location.pathname.startsWith('/components'),
+    );
     const [theme, setTheme] = useState<'light' | 'dark'>(() => {
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
@@ -43,7 +48,7 @@ export const App = () => {
                 </label>
 
                 <nav aria-label="Documentation">
-                    {pageRoutes.map(({ label, path }) => (
+                    {primaryRoutes.map(({ label, path }) => (
                         <NavLink
                             key={path}
                             to={path}
@@ -58,6 +63,55 @@ export const App = () => {
                             {label}
                         </NavLink>
                     ))}
+                    <div>
+                        <button
+                            type="button"
+                            onClick={() => setComponentsOpen((open) => !open)}
+                            aria-expanded={componentsOpen}
+                            aria-controls="component-links"
+                            className="mb-1 flex w-full items-center rounded-md px-2 py-1.5 text-left text-sm text-slate-600 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-slate-500 dark:text-slate-300 dark:hover:bg-slate-800">
+                            <span className="flex-1">Componentes</span>
+                            <ChevronDown
+                                aria-hidden="true"
+                                size={16}
+                                className={`text-slate-500 transition-transform ${componentsOpen ? 'rotate-180' : ''}`}
+                            />
+                        </button>
+                        {componentsOpen && (
+                            <div
+                                id="component-links"
+                                className="ml-3 border-l border-slate-200 pl-3 dark:border-slate-700">
+                                <NavLink
+                                    to="/components"
+                                    end
+                                    className={({ isActive }) =>
+                                        `mb-1 block rounded-md px-2 py-1.5 text-sm transition-colors ${
+                                            isActive
+                                                ? 'bg-slate-200 font-medium text-slate-950 dark:bg-slate-800 dark:text-white'
+                                                : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                                        }`
+                                    }>
+                                    Todos los componentes
+                                </NavLink>
+                                {[...componentRoutes]
+                                    .sort((a, b) => a.label.localeCompare(b.label))
+                                    .map(({ label, path }) => (
+                                    <NavLink
+                                        key={path}
+                                        to={path}
+                                        className={({ isActive }) =>
+                                            `mb-1 block rounded-md px-2 py-1.5 text-sm transition-colors ${
+                                                isActive
+                                                    ? 'bg-slate-200 font-medium text-slate-950 dark:bg-slate-800 dark:text-white'
+                                                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                                            }`
+                                        }>
+                                        {label}
+                                    </NavLink>
+                                    ))}
+                            </div>
+                        )}
+                    </div>
                 </nav>
             </aside>
 
