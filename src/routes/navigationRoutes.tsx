@@ -44,6 +44,11 @@ const IconComponent = lazy(() =>
         default: IconDocumentationPage,
     })),
 );
+const ImageComponent = lazy(() =>
+    import('@pages/components/ImageDocumentationPage').then(({ ImageDocumentationPage }) => ({
+        default: ImageDocumentationPage,
+    })),
+);
 const ButtonComponent = lazy(() =>
     import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
@@ -65,6 +70,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Checkbox', path: '/components/checkbox', Element: CheckboxComponent },
     { label: 'Divider', path: '/components/divider', Element: DividerComponent },
     { label: 'Icon', path: '/components/icon', Element: IconComponent },
+    { label: 'Image', path: '/components/image', Element: ImageComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },

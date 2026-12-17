@@ -31,14 +31,14 @@ export const IconDocumentationPage = () => (
                     <h1 className="mt-5 text-4xl font-black tracking-tight">Icon</h1>
                     <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600 dark:text-slate-300">Componente para mostrar una imagen como icono. Proporciona una ruta, texto alternativo opcional y clases o estilos para ajustar su presentación.</p>
                     <div className="mt-7 flex flex-wrap items-center gap-6 rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-slate-800 dark:bg-slate-950">
-                        <div className="flex items-center gap-3"><Icon src="/favicon.svg" alt="Ejemplo de imagen" className="size-10 rounded-md object-contain" /><span className="text-sm">Icono con tamaño personalizado</span></div>
-                        <div className="flex items-center gap-3"><Icon src="/favicon.svg" alt="" className="size-6 opacity-60" /><span className="text-sm">Imagen decorativa con alt vacío</span></div>
+                        <div className="flex items-center gap-3"><Icon src="/tdi_icon.jpg" alt="Ejemplo de imagen" className="size-10 rounded-md object-contain" /><span className="text-sm">Icono con tamaño personalizado</span></div>
+                        <div className="flex items-center gap-3"><Icon src="/tdi_icon.jpg" alt="" className="size-6 opacity-60" /><span className="text-sm">Imagen decorativa con alt vacío</span></div>
                     </div>
                 </header>
 
                 <Section id="import" number="01" title="Importación" description="Importa Icon desde el paquete y pásale una ruta pública o una imagen importada como src.">
-                    <CodePreview label="Icon · importación y uso" preview={<Icon src="/favicon.svg" alt="Imagen de ejemplo" className="size-12 rounded-md object-contain" />}>
-                        {`import { Icon } from '@tdi/ui-components';\n\nexport function Example() {\n  return (\n    <Icon\n      src="/favicon.svg"\n      alt="Imagen de ejemplo"\n      className="size-12 object-contain"\n    />\n  );\n}`}
+                    <CodePreview label="Icon · importación y uso" preview={<Icon src="/tdi_icon.jpg" alt="Imagen de ejemplo" className="size-12 rounded-md object-contain" />}>
+                        {`import { Icon } from '@tdi/ui-components';\n\nexport function Example() {\n  return (\n    <Icon\n      src="/tdi_icon.jpg"\n      alt="Imagen de ejemplo"\n      className="size-12 object-contain"\n    />\n  );\n}`}
                     </CodePreview>
                 </Section>
 
@@ -56,29 +56,29 @@ export const IconDocumentationPage = () => (
                     <div className="grid gap-6 xl:grid-cols-2">
                         <div className="space-y-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
                             <h3 className="font-semibold">Uso mínimo</h3>
-                            <Icon src="/favicon.svg" alt="Imagen de ejemplo" />
-                            <CodePreview label="src requerido">{`<Icon src="/favicon.svg" />`}</CodePreview>
+                            <Icon src="/tdi_icon.jpg" alt="Imagen de ejemplo" />
+                            <CodePreview label="src requerido">{`<Icon src="/tdi_icon.jpg" />`}</CodePreview>
                             <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">alt vacío es el valor predeterminado.</p>
                         </div>
                         <div className="space-y-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
                             <h3 className="font-semibold">Tamaño y ajuste de imagen</h3>
-                            <Icon src="/favicon.svg" alt="Imagen de ejemplo" className="size-12 rounded-lg bg-slate-100 p-1 object-contain dark:bg-slate-800" />
-                            <CodePreview label="className" preview={<Icon src="/favicon.svg" alt="Imagen de ejemplo" className="size-12 rounded-lg bg-slate-100 p-1 object-contain dark:bg-slate-800" />}>{`<Icon\n  src="/favicon.svg"\n  alt="Imagen de ejemplo"\n  className="size-12 rounded-lg bg-slate-100 p-1 object-contain"\n/>`}</CodePreview>
+                            <Icon src="/tdi_icon.jpg" alt="Imagen de ejemplo" className="size-12 rounded-lg bg-slate-100 p-1 object-contain dark:bg-slate-800" />
+                            <CodePreview label="className" preview={<Icon src="/tdi_icon.jpg" alt="Imagen de ejemplo" className="size-12 rounded-lg bg-slate-100 p-1 object-contain dark:bg-slate-800" />}>{`<Icon\n  src="/tdi_icon.jpg"\n  alt="Imagen de ejemplo"\n  className="size-12 rounded-lg bg-slate-100 p-1 object-contain"\n/>`}</CodePreview>
                         </div>
                         <div className="space-y-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
                             <h3 className="font-semibold">Estilos en línea</h3>
-                            <Icon src="/favicon.svg" alt="Imagen con estilo en línea" styles={{ width: 56, height: 40, objectFit: 'contain', borderRadius: 8, backgroundColor: '#e2e8f0' }} />
-                            <CodePreview label="styles">{`<Icon\n  src="/favicon.svg"\n  alt="Imagen con estilo en línea"\n  styles={{\n    width: 56,\n    height: 40,\n    objectFit: 'contain',\n    borderRadius: 8,\n  }}\n/>`}</CodePreview>
+                            <Icon src="/tdi_icon.jpg" alt="Imagen con estilo en línea" styles={{ width: 56, height: 40, objectFit: 'contain', borderRadius: 8, backgroundColor: '#e2e8f0' }} />
+                            <CodePreview label="styles">{`<Icon\n  src="/tdi_icon.jpg"\n  alt="Imagen con estilo en línea"\n  styles={{\n    width: 56,\n    height: 40,\n    objectFit: 'contain',\n    borderRadius: 8,\n  }}\n/>`}</CodePreview>
                         </div>
                         <div className="space-y-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
                             <h3 className="font-semibold">Imagen decorativa</h3>
-                            <div className="flex items-center gap-2"><Icon src="/favicon.svg" alt="" className="size-6 opacity-60" /><span className="text-sm">Estado disponible</span></div>
+                            <div className="flex items-center gap-2"><Icon src="/tdi_icon.jpg" alt="" className="size-6 opacity-60" /><span className="text-sm">Estado disponible</span></div>
                             <CodePreview label="alt vacío">{`<Icon src={statusImage} alt="" aria-hidden="true" />`}</CodePreview>
                             <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">El componente no tipa atributos adicionales como aria-hidden; este ejemplo ilustra el patrón de imagen decorativa con alt vacío, y puedes envolverlo o extenderlo si necesitas atributos ARIA.</p>
                         </div>
                         <div className="space-y-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
                             <h3 className="font-semibold">Ruta de asset importado</h3>
-                            <Icon src="/favicon.svg" alt="Logo de sucursal" className="size-10 object-contain" />
+                            <Icon src="/tdi_icon.jpg" alt="Logo de sucursal" className="size-10 object-contain" />
                             <CodePreview label="Asset local">{`import branchLogo from './assets/branch-logo.png';\n\n<Icon src={branchLogo} alt="Logo de sucursal" />`}</CodePreview>
                             <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">También puedes pasar una ruta pública, como <code>/assets/logo.png</code>, o una URL remota válida.</p>
                         </div>
@@ -123,4 +123,5 @@ export const IconDocumentationPage = () => (
         </div>
     </main>
 );
+
 
