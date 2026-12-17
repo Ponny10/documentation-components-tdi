@@ -92,6 +92,11 @@ const SkeletonComponent = lazy(() =>
         default: SkeletonDocumentationPage,
     })),
 );
+const SwitchComponent = lazy(() =>
+    import('@pages/components/SwitchDocumentationPage').then(({ SwitchDocumentationPage }) => ({
+        default: SwitchDocumentationPage,
+    })),
+);
 const TextComponent = lazy(() =>
     import('@pages/components/TextDocumenationPage').then(({ TextDocumenationPage }) => ({
         default: TextDocumenationPage,
@@ -116,6 +121,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'SectionHeader', path: '/components/section-header', Element: SectionHeaderComponent },
     { label: 'SignaturePad', path: '/components/signature-pad', Element: SignaturePadComponent },
     { label: 'Skeleton', path: '/components/skeleton', Element: SkeletonComponent },
+    { label: 'Switch', path: '/components/switch', Element: SwitchComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
 ];
