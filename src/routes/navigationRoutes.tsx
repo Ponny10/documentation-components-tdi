@@ -39,6 +39,11 @@ const DividerComponent = lazy(() =>
         default: DividerDocumentationPage,
     })),
 );
+const ErrorTooltipComponent = lazy(() =>
+    import('@pages/components/ErrorTooltipDocumentationPage').then(({ ErrorTooltipDocumentationPage }) => ({
+        default: ErrorTooltipDocumentationPage,
+    })),
+);
 const IconComponent = lazy(() =>
     import('@pages/components/IconDocumentationPage').then(({ IconDocumentationPage }) => ({
         default: IconDocumentationPage,
@@ -69,6 +74,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Badge', path: '/components/badge', Element: BadgeComponent },
     { label: 'Checkbox', path: '/components/checkbox', Element: CheckboxComponent },
     { label: 'Divider', path: '/components/divider', Element: DividerComponent },
+    { label: 'ErrorTooltip', path: '/components/error-tooltip', Element: ErrorTooltipComponent },
     { label: 'Icon', path: '/components/icon', Element: IconComponent },
     { label: 'Image', path: '/components/image', Element: ImageComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
