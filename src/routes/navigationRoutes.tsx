@@ -81,8 +81,15 @@ const SectionHeaderComponent = lazy(() =>
     ),
 );
 const SignaturePadComponent = lazy(() =>
-    import('@pages/components/SignaturePadDocumentationPage').then(({ SignaturePadDocumentationPage }) => ({
-        default: SignaturePadDocumentationPage,
+    import('@pages/components/SignaturePadDocumentationPage').then(
+        ({ SignaturePadDocumentationPage }) => ({
+            default: SignaturePadDocumentationPage,
+        }),
+    ),
+);
+const SkeletonComponent = lazy(() =>
+    import('@pages/components/SkeletonDocumentationPage').then(({ SkeletonDocumentationPage }) => ({
+        default: SkeletonDocumentationPage,
     })),
 );
 const TextComponent = lazy(() =>
@@ -108,6 +115,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'RadioButton', path: '/components/radio-button', Element: RadioButtonComponent },
     { label: 'SectionHeader', path: '/components/section-header', Element: SectionHeaderComponent },
     { label: 'SignaturePad', path: '/components/signature-pad', Element: SignaturePadComponent },
+    { label: 'Skeleton', path: '/components/skeleton', Element: SkeletonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
 ];
