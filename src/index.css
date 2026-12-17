@@ -6,6 +6,7 @@
 
 @theme {
     --color-base-50: #faf5f7;
+    --color-base-100: #f6edf1;
     --color-base-350: #d3a7b7;
     --color-base-700: #74404c;
     --color-primary: oklch(59.435% 0.077 254.027);

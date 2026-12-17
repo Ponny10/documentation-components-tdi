@@ -64,6 +64,11 @@ const RadioButtonComponent = lazy(() =>
         default: RadioButtonDocumentationPage,
     })),
 );
+const SectionHeaderComponent = lazy(() =>
+    import('@pages/components/SectionHeaderDocumentationPage').then(({ SectionHeaderDocumentationPage }) => ({
+        default: SectionHeaderDocumentationPage,
+    })),
+);
 const ButtonComponent = lazy(() =>
     import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
@@ -89,6 +94,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Image', path: '/components/image', Element: ImageComponent },
     { label: 'Input', path: '/components/input', Element: InputComponent },
     { label: 'RadioButton', path: '/components/radio-button', Element: RadioButtonComponent },
+    { label: 'SectionHeader', path: '/components/section-header', Element: SectionHeaderComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
