@@ -107,6 +107,11 @@ const TextAreaComponent = lazy(() =>
         default: TextAreaDocumentationPage,
     })),
 );
+const TreeViewComponent = lazy(() =>
+    import('@pages/components/TreeViewDocumentationPage').then(({ TreeViewDocumentationPage }) => ({
+        default: TreeViewDocumentationPage,
+    })),
+);
 
 export const navigationRoutes: _RouteDefinition[] = [
     { label: '', path: '', Element: App },
@@ -129,5 +134,6 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Switch', path: '/components/switch', Element: SwitchComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: 'TextArea', path: '/components/text-area', Element: TextAreaComponent },
+    { label: 'TreeView', path: '/components/tree-view', Element: TreeViewComponent },
     { label: '', path: '*', Element: NotFound },
 ];
