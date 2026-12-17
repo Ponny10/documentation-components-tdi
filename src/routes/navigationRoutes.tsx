@@ -29,6 +29,11 @@ const BadgeComponent = lazy(() =>
         default: BadgeDocumentationPage,
     })),
 );
+const ButtonComponent = lazy(() =>
+    import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
+        default: ButtonDocumentationPage,
+    })),
+);
 const CheckboxComponent = lazy(() =>
     import('@pages/components/CheckboxDocumentationPage').then(({ CheckboxDocumentationPage }) => ({
         default: CheckboxDocumentationPage,
@@ -40,9 +45,11 @@ const DividerComponent = lazy(() =>
     })),
 );
 const ErrorTooltipComponent = lazy(() =>
-    import('@pages/components/ErrorTooltipDocumentationPage').then(({ ErrorTooltipDocumentationPage }) => ({
-        default: ErrorTooltipDocumentationPage,
-    })),
+    import('@pages/components/ErrorTooltipDocumentationPage').then(
+        ({ ErrorTooltipDocumentationPage }) => ({
+            default: ErrorTooltipDocumentationPage,
+        }),
+    ),
 );
 const IconComponent = lazy(() =>
     import('@pages/components/IconDocumentationPage').then(({ IconDocumentationPage }) => ({
@@ -60,18 +67,22 @@ const InputComponent = lazy(() =>
     })),
 );
 const RadioButtonComponent = lazy(() =>
-    import('@pages/components/RadioButtonDocumentationPage').then(({ RadioButtonDocumentationPage }) => ({
-        default: RadioButtonDocumentationPage,
-    })),
+    import('@pages/components/RadioButtonDocumentationPage').then(
+        ({ RadioButtonDocumentationPage }) => ({
+            default: RadioButtonDocumentationPage,
+        }),
+    ),
 );
 const SectionHeaderComponent = lazy(() =>
-    import('@pages/components/SectionHeaderDocumentationPage').then(({ SectionHeaderDocumentationPage }) => ({
-        default: SectionHeaderDocumentationPage,
-    })),
+    import('@pages/components/SectionHeaderDocumentationPage').then(
+        ({ SectionHeaderDocumentationPage }) => ({
+            default: SectionHeaderDocumentationPage,
+        }),
+    ),
 );
-const ButtonComponent = lazy(() =>
-    import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
-        default: ButtonDocumentationPage,
+const SignaturePadComponent = lazy(() =>
+    import('@pages/components/SignaturePadDocumentationPage').then(({ SignaturePadDocumentationPage }) => ({
+        default: SignaturePadDocumentationPage,
     })),
 );
 const TextComponent = lazy(() =>
@@ -87,6 +98,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Instalación', path: '/instalation', Element: Instalation },
     { label: 'Componentes', path: '/components', Element: Components },
     { label: 'Badge', path: '/components/badge', Element: BadgeComponent },
+    { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Checkbox', path: '/components/checkbox', Element: CheckboxComponent },
     { label: 'Divider', path: '/components/divider', Element: DividerComponent },
     { label: 'ErrorTooltip', path: '/components/error-tooltip', Element: ErrorTooltipComponent },
@@ -95,8 +107,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Input', path: '/components/input', Element: InputComponent },
     { label: 'RadioButton', path: '/components/radio-button', Element: RadioButtonComponent },
     { label: 'SectionHeader', path: '/components/section-header', Element: SectionHeaderComponent },
-    { label: 'Button', path: '/components/button', Element: ButtonComponent },
+    { label: 'SignaturePad', path: '/components/signature-pad', Element: SignaturePadComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
 ];
-
