@@ -29,6 +29,11 @@ const BadgeComponent = lazy(() =>
         default: BadgeDocumentationPage,
     })),
 );
+const CheckboxComponent = lazy(() =>
+    import('@pages/components/CheckboxDocumentationPage').then(({ CheckboxDocumentationPage }) => ({
+        default: CheckboxDocumentationPage,
+    })),
+);
 const ButtonComponent = lazy(() =>
     import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
@@ -47,6 +52,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Instalación', path: '/instalation', Element: Instalation },
     { label: 'Componentes', path: '/components', Element: Components },
     { label: 'Badge', path: '/components/badge', Element: BadgeComponent },
+    { label: 'Checkbox', path: '/components/checkbox', Element: CheckboxComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
