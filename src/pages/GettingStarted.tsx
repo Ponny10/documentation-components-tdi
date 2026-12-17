@@ -8,7 +8,7 @@ import {
     Terminal,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CodePreview } from '../components/CodePreview';
+import { CodePreview } from '@components/CodePreview';
 
 export const GettingStarted = () => (
     <article>
@@ -191,3 +191,4 @@ export const GettingStarted = () => (
         </nav>
     </article>
 );
+

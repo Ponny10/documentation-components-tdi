@@ -6,31 +6,38 @@ export type _RouteDefinition = {
     Element: LazyExoticComponent<ComponentType>;
 };
 
-const App = lazy(() => import('../App').then(({ App }) => ({ default: App })));
+const App = lazy(() => import('@/App').then(({ App }) => ({ default: App })));
 const Components = lazy(() =>
-    import('../pages/Components').then(({ Components }) => ({ default: Components })),
+    import('@pages/Components').then(({ Components }) => ({ default: Components })),
 );
-const TextComponent = lazy(() =>
-    import('../pages/components/TextDocumenationPage').then(({ TextDocumenationPage }) => ({
-        default: TextDocumenationPage,
+const GettingStarted = lazy(() =>
+    import('@pages/GettingStarted').then(({ GettingStarted }) => ({ default: GettingStarted })),
+);
+const Instalation = lazy(() =>
+    import('@pages/Instalation').then(({ Instalation }) => ({ default: Instalation })),
+);
+const Introduction = lazy(() =>
+    import('@pages/Introduction').then(({ Introduction }) => ({ default: Introduction })),
+);
+const NotFound = lazy(() =>
+    import('@pages/NotFound').then(({ NotFound }) => ({ default: NotFound })),
+);
+
+/* Components Page */
+const BadgeComponent = lazy(() =>
+    import('@pages/components/BadgeDocumentationPage').then(({ BadgeDocumentationPage }) => ({
+        default: BadgeDocumentationPage,
     })),
 );
 const ButtonComponent = lazy(() =>
-    import('../pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
+    import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
     })),
 );
-const GettingStarted = lazy(() =>
-    import('../pages/GettingStarted').then(({ GettingStarted }) => ({ default: GettingStarted })),
-);
-const Instalation = lazy(() =>
-    import('../pages/Instalation').then(({ Instalation }) => ({ default: Instalation })),
-);
-const Introduction = lazy(() =>
-    import('../pages/Introduction').then(({ Introduction }) => ({ default: Introduction })),
-);
-const NotFound = lazy(() =>
-    import('../pages/NotFound').then(({ NotFound }) => ({ default: NotFound })),
+const TextComponent = lazy(() =>
+    import('@pages/components/TextDocumenationPage').then(({ TextDocumenationPage }) => ({
+        default: TextDocumenationPage,
+    })),
 );
 
 export const navigationRoutes: _RouteDefinition[] = [
@@ -39,7 +46,9 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Comenzar', path: '/getting-started', Element: GettingStarted },
     { label: 'Instalación', path: '/instalation', Element: Instalation },
     { label: 'Componentes', path: '/components', Element: Components },
-    { label: 'Text', path: '/components/text', Element: TextComponent },
+    { label: 'Badge', path: '/components/badge', Element: BadgeComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
+    { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
 ];
+

@@ -1,4 +1,5 @@
-import { Text } from '../../project/src/components/Text';
+import { Text } from '@referenceComponent/Text';
+import { CodePreview } from '@components/CodePreview';
 
 const props = [
     [
@@ -191,8 +192,20 @@ export const TextDocumenationPage = () => (
                 </header>
 
                 <Section
-                    id="overview"
+                    id="import"
                     number="01"
+                    title="Importación"
+                    description="Importa Text desde el paquete de componentes y úsalo en el JSX de tu aplicación.">
+                    <CodePreview
+                        label="Text · importación y uso"
+                        preview={<Text type="h3">Hola desde Text</Text>}>
+                        {`import { Text } from '@tdi/ui-components';\n\nexport function Example() {\n  return <Text type="h3">Hola desde Text</Text>;\n}`}
+                    </CodePreview>
+                </Section>
+
+                <Section
+                    id="overview"
+                    number="02"
                     title="Descripción"
                     description="Text decide la etiqueta según type (p por defecto), toma el contenido de children o de text y combina las clases y estilos recibidos.">
                     <div className="grid gap-4 sm:grid-cols-3">
@@ -224,7 +237,7 @@ export const TextDocumenationPage = () => (
 
                 <Section
                     id="examples"
-                    number="02"
+                    number="03"
                     title="Formas de uso"
                     description="La página instancia el Text real de src/project para que puedas comparar el resultado con el fragmento de código.">
                     <div className="grid gap-6 xl:grid-cols-2">
@@ -270,7 +283,7 @@ export const TextDocumenationPage = () => (
 
                 <Section
                     id="types"
-                    number="03"
+                    number="04"
                     title="Tipos de texto"
                     description="Cada tipo selecciona la etiqueta HTML del mismo nombre y su clase predeterminada de typeCustomMap.">
                     <div className="space-y-3">
@@ -297,7 +310,7 @@ export const TextDocumenationPage = () => (
 
                 <Section
                     id="styles"
-                    number="04"
+                    number="05"
                     title="Estilos predefinidos y personalizados"
                     description="Por defecto, las clases se toman de typeCustomMap. La prop custom omite esas clases, útil cuando quieres controlar por completo las clases del elemento.">
                     <div className="grid gap-6 xl:grid-cols-2">
@@ -359,11 +372,11 @@ export const TextDocumenationPage = () => (
 
                 <Section
                     id="props"
-                    number="05"
+                    number="06"
                     title="Referencia de props"
                     description="Las props CSS mostradas están declaradas en _TextProps y tipadas usando CSSProperties de React.">
                     <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
-                        <table className="w-full min-w-[850px] text-left text-sm">
+                        <table className="w-full min-w-212.5 text-left text-sm">
                             <thead className="bg-slate-50 text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-800 dark:text-slate-400">
                                 <tr>
                                     <th className="px-4 py-3">Prop</th>
@@ -402,7 +415,7 @@ export const TextDocumenationPage = () => (
                     </div>
                 </Section>
 
-                <Section id="notes" number="06" title="Comportamiento y notas">
+                    <Section id="notes" number="07" title="Comportamiento y notas">
                     <ul className="space-y-3 text-sm leading-6 text-slate-600 dark:text-slate-300">
                         <li className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800/60">
                             <strong className="text-slate-900 dark:text-slate-100">
@@ -446,6 +459,7 @@ export const TextDocumenationPage = () => (
                 </p>
                 <nav className="mt-8 flex gap-2 overflow-x-auto lg:flex-col" aria-label="Secciones">
                     {[
+                            ['import', 'Importación'],
                         ['overview', 'Descripción'],
                         ['examples', 'Ejemplos'],
                         ['types', 'Tipos de texto'],
@@ -465,3 +479,4 @@ export const TextDocumenationPage = () => (
         </div>
     </main>
 );
+
