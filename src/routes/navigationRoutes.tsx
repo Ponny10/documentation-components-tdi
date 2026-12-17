@@ -54,6 +54,11 @@ const ImageComponent = lazy(() =>
         default: ImageDocumentationPage,
     })),
 );
+const InputComponent = lazy(() =>
+    import('@pages/components/InputDocumentationPage').then(({ InputDocumentationPage }) => ({
+        default: InputDocumentationPage,
+    })),
+);
 const ButtonComponent = lazy(() =>
     import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
@@ -77,6 +82,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'ErrorTooltip', path: '/components/error-tooltip', Element: ErrorTooltipComponent },
     { label: 'Icon', path: '/components/icon', Element: IconComponent },
     { label: 'Image', path: '/components/image', Element: ImageComponent },
+    { label: 'Input', path: '/components/input', Element: InputComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },
