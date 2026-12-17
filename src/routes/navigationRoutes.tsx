@@ -112,6 +112,11 @@ const TreeViewComponent = lazy(() =>
         default: TreeViewDocumentationPage,
     })),
 );
+const VideoComponent = lazy(() =>
+    import('@pages/components/VideoDocumentationPage').then(({ VideoDocumentationPage }) => ({
+        default: VideoDocumentationPage,
+    })),
+);
 
 export const navigationRoutes: _RouteDefinition[] = [
     { label: '', path: '', Element: App },
@@ -135,5 +140,6 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: 'TextArea', path: '/components/text-area', Element: TextAreaComponent },
     { label: 'TreeView', path: '/components/tree-view', Element: TreeViewComponent },
+    { label: 'Video', path: '/components/video', Element: VideoComponent },
     { label: '', path: '*', Element: NotFound },
 ];

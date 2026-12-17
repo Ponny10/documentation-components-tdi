@@ -7,12 +7,27 @@ import { navigationRoutes } from './routes/navigationRoutes';
 
 export const App = () => {
     const [sidebarOpen, setSidebarOpen] = useState(true);
+    const [searchQuery, setSearchQuery] = useState('');
     const [, ...pageRoutes] = navigationRoutes;
     const componentRoutes = pageRoutes.filter(({ path }) => path.startsWith('/components/'));
     const primaryRoutes = pageRoutes.filter(({ path }) => !path.startsWith('/components'));
     const [componentsOpen, setComponentsOpen] = useState(() =>
         window.location.pathname.startsWith('/components'),
     );
+    const normalizedQuery = searchQuery
+        .trim()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLocaleLowerCase();
+    const filteredComponentRoutes = [...componentRoutes]
+        .filter(({ label }) =>
+            label
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLocaleLowerCase()
+                .includes(normalizedQuery),
+        )
+        .sort((a, b) => a.label.localeCompare(b.label));
     const [theme, setTheme] = useState<'light' | 'dark'>(() => {
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
@@ -30,11 +45,14 @@ export const App = () => {
                 id="documentation-sidebar"
                 className={`${sidebarOpen ? 'block' : 'hidden'} border-b border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-900 md:fixed md:inset-y-0 md:left-0 md:w-64 md:border-b-0 md:border-r`}>
                 <Link to="/" className="mb-6 flex items-center gap-3 font-semibold">
-                    <span className="grid size-9 place-items-center rounded-lg bg-slate-900 text-white dark:bg-white dark:text-slate-900">
-                        D
+                    <span className="grid size-9 place-items-center rounded-lg bg-gradient-to-r from-blue-700 via-white to-red-600 text-xs font-bold text-slate-900 ring-1 ring-slate-200">
+                        TDI
                     </span>
                     <span>
-                        Docs<span className="block text-xs font-normal text-slate-500">v1.0.0</span>
+                        Documentación
+                        <span className="block text-xs font-normal text-slate-500">
+                            v0.0.5 alpha
+                        </span>
                     </span>
                 </Link>
 
@@ -42,6 +60,13 @@ export const App = () => {
                     <span className="sr-only">Search the docs</span>
                     <input
                         type="search"
+                        value={searchQuery}
+                        onChange={(event) => {
+                            const query = event.target.value;
+                            setSearchQuery(query);
+                            if (query.trim()) setComponentsOpen(true);
+                        }}
+                        aria-label="Buscar componente"
                         placeholder="Buscar componente..."
                         className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm outline-none placeholder:text-slate-400 focus:border-slate-400 dark:border-slate-700 dark:bg-slate-950"
                     />
@@ -93,9 +118,7 @@ export const App = () => {
                                     }>
                                     Todos los componentes
                                 </NavLink>
-                                {[...componentRoutes]
-                                    .sort((a, b) => a.label.localeCompare(b.label))
-                                    .map(({ label, path }) => (
+                                {filteredComponentRoutes.map(({ label, path }) => (
                                     <NavLink
                                         key={path}
                                         to={path}
@@ -108,7 +131,14 @@ export const App = () => {
                                         }>
                                         {label}
                                     </NavLink>
-                                    ))}
+                                ))}
+                                {normalizedQuery && filteredComponentRoutes.length === 0 && (
+                                    <p
+                                        className="px-2 py-1.5 text-sm text-slate-500 dark:text-slate-400"
+                                        role="status">
+                                        No se encontraron componentes.
+                                    </p>
+                                )}
                             </div>
                         )}
                     </div>
