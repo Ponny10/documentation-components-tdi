@@ -137,9 +137,9 @@ export const ButtonDocumentationPage = () => {
             <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 lg:grid-cols-[220px_minmax(0,1fr)] lg:px-8">
                 <aside className="lg:sticky lg:top-8 lg:h-fit">
                     <p className="text-sm font-extrabold tracking-tight">
-                        CBK <span className="text-cyan-700">/ Componentes</span>
+                        TDI <span className="text-cyan-700 dark:text-cyan-400">/ Componentes</span>
                     </p>
-                    <p className="mt-1 text-xs text-slate-500">Sistema de interfaz</p>
+                    <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Componentes interno</p>
                     <nav
                         className="mt-8 flex gap-2 overflow-x-auto lg:flex-col"
                         aria-label="Secciones">
@@ -165,7 +165,7 @@ export const ButtonDocumentationPage = () => {
                     <header id="top" className="py-12">
                         <div className="flex flex-wrap gap-2">
                             <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-800">
-                                cbk-web-frontend
+                                @tdi/ui-components
                             </span>
                             <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">
                                 components/Button

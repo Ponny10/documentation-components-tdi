@@ -171,7 +171,7 @@ export const TextDocumenationPage = () => (
                 <header id="top" className="py-12">
                     <div className="flex flex-wrap gap-2">
                         <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-800 dark:bg-cyan-950 dark:text-cyan-200">
-                            cbk-web-frontend
+                            @tdi/ui-components
                         </span>
                         <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
                             components/Text

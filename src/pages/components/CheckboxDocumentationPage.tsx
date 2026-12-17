@@ -38,7 +38,7 @@ export const CheckboxDocumentationPage = () => {
                 <article className="min-w-0 rounded-3xl border border-slate-200 bg-white px-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 md:px-10">
                     <header id="top" className="py-12">
                         <div className="flex flex-wrap gap-2">
-                            <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-800 dark:bg-cyan-950 dark:text-cyan-200">cbk-web-frontend</span>
+                            <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-800 dark:bg-cyan-950 dark:text-cyan-200">@tdi/ui-components</span>
                             <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">components/CheckBox</span>
                         </div>
                         <h1 className="mt-5 text-4xl font-black tracking-tight">CheckBox</h1>
@@ -136,8 +136,8 @@ export const CheckboxDocumentationPage = () => {
                 </article>
 
                 <aside className="order-first lg:order-none lg:sticky lg:top-8 lg:h-fit">
-                    <p className="text-sm font-extrabold tracking-tight">CBK <span className="text-cyan-700 dark:text-cyan-400">/ Componentes</span></p>
-                    <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Sistema de interfaz</p>
+                    <p className="text-sm font-extrabold tracking-tight">TDI <span className="text-cyan-700 dark:text-cyan-400">/ Componentes</span></p>
+                    <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Componentes interno</p>
                     <nav className="mt-8 flex gap-2 overflow-x-auto lg:flex-col" aria-label="Secciones">
                         {[
                             ['import', 'Importación'],

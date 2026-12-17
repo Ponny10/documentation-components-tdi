@@ -34,6 +34,11 @@ const CheckboxComponent = lazy(() =>
         default: CheckboxDocumentationPage,
     })),
 );
+const DividerComponent = lazy(() =>
+    import('@pages/components/DividerDocumentationPage').then(({ DividerDocumentationPage }) => ({
+        default: DividerDocumentationPage,
+    })),
+);
 const ButtonComponent = lazy(() =>
     import('@pages/components/ButtonDocumentationPage').then(({ ButtonDocumentationPage }) => ({
         default: ButtonDocumentationPage,
@@ -53,6 +58,7 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Componentes', path: '/components', Element: Components },
     { label: 'Badge', path: '/components/badge', Element: BadgeComponent },
     { label: 'Checkbox', path: '/components/checkbox', Element: CheckboxComponent },
+    { label: 'Divider', path: '/components/divider', Element: DividerComponent },
     { label: 'Button', path: '/components/button', Element: ButtonComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
     { label: '', path: '*', Element: NotFound },

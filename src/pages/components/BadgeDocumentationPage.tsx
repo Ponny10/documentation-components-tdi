@@ -114,7 +114,7 @@ export const BadgeDocumentationPage = () => {
                     <header id="top" className="py-12">
                         <div className="flex flex-wrap gap-2">
                             <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-800 dark:bg-cyan-950 dark:text-cyan-200">
-                                cbk-web-frontend
+                                @tdi/ui-components
                             </span>
                             <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
                                 components/Badge
@@ -435,7 +435,7 @@ export const BadgeDocumentationPage = () => {
                         TDI <span className="text-cyan-700 dark:text-cyan-400">/ Componentes</span>
                     </p>
                     <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                        Sistema de interfaz
+                        Componentes interno
                     </p>
                     <nav
                         className="mt-8 flex gap-2 overflow-x-auto lg:flex-col"
