@@ -102,6 +102,11 @@ const TextComponent = lazy(() =>
         default: TextDocumenationPage,
     })),
 );
+const TextAreaComponent = lazy(() =>
+    import('@pages/components/TextAreaDocumentationPage').then(({ TextAreaDocumentationPage }) => ({
+        default: TextAreaDocumentationPage,
+    })),
+);
 
 export const navigationRoutes: _RouteDefinition[] = [
     { label: '', path: '', Element: App },
@@ -123,5 +128,6 @@ export const navigationRoutes: _RouteDefinition[] = [
     { label: 'Skeleton', path: '/components/skeleton', Element: SkeletonComponent },
     { label: 'Switch', path: '/components/switch', Element: SwitchComponent },
     { label: 'Text', path: '/components/text', Element: TextComponent },
+    { label: 'TextArea', path: '/components/text-area', Element: TextAreaComponent },
     { label: '', path: '*', Element: NotFound },
 ];
