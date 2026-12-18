@@ -92,7 +92,7 @@ export default function Button({
     const buttonClass = [
         'flex justify-center items-center transition-all duration-150 rounded hover:cursor-pointer',
         'disabled:cursor-not-allowed disabled:opacity-50 active:scale-98',
-        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-base-400 focus-visible:ring-offset-1',
+        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-base-400 focus-visible:ring-offset-1 dark:focus-visible:ring-offset-slate-950',
         sizeButtonMap[size],
         variantButtonMap[typeButton],
         className,

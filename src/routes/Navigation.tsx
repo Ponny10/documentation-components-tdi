@@ -1,8 +1,18 @@
-import { Suspense } from 'react';
+import { Suspense, useLayoutEffect } from 'react';
 
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 
 import { navigationRoutes } from './navigationRoutes';
+
+const ScrollToTop = () => {
+    const { pathname } = useLocation();
+
+    useLayoutEffect(() => {
+        window.scrollTo(0, 0);
+    }, [pathname]);
+
+    return null;
+};
 
 export const Navigation = () => {
     const [layoutRoute, ...pageRoutes] = navigationRoutes;
@@ -10,6 +20,7 @@ export const Navigation = () => {
 
     return (
         <BrowserRouter>
+            <ScrollToTop />
             <Suspense fallback={<p>Cargando documentación…</p>}>
                 <Routes>
                     <Route element={<Layout />}>

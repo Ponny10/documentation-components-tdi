@@ -96,7 +96,7 @@ export const Introduction = () => (
         <Link
             to="/getting-started"
             className="inline-flex items-center gap-2 rounded-md font-medium text-indigo-700 hover:text-indigo-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-100 dark:focus-visible:outline-indigo-400">
-            Ir a Getting Started
+            Primeros pasos
             <ArrowRight aria-hidden="true" size={17} />
         </Link>
     </article>
