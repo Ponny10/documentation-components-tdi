@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import { RadioButton } from '@referenceComponent/RadioButton';
+import { RadioButton } from '../../project/src/components/RadioButton';
 
 const props = [
     ['label', 'string', 'Requerido', 'Texto que se muestra junto al radio y queda dentro de la etiqueta HTML que envuelve al control.'],
@@ -25,7 +25,6 @@ function Section({ id, number, title, description, children }: { id: string; num
 
 export const RadioButtonDocumentationPage = () => {
     const [plan, setPlan] = useState('standard');
-    const [answer, setAnswer] = useState('yes');
     const [previewChoice, setPreviewChoice] = useState('yes');
     const [contactMethod, setContactMethod] = useState('email');
     const [initialAnswer, setInitialAnswer] = useState('yes');

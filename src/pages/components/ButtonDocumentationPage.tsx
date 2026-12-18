@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import Button from 'components/Button';
-import { Svg } from 'components/Svg';
+import Button from '../../project/src/components/Button';
+import { Svg } from '../../project/src/components/Svg';
 
 const variants = [
     'primary',

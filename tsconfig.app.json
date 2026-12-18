@@ -10,8 +10,7 @@
         "paths": {
             "@/*": ["./src/*"],
             "@components/*": ["./src/components/*"],
-            "@pages/*": ["./src/pages/*"],
-            "@referenceComponent/*": ["./src/project/src/components/*"]
+            "@pages/*": ["./src/pages/*"]
         },
 
         /* Bundler mode */
@@ -28,5 +27,6 @@
         "erasableSyntaxOnly": true,
         "noFallthroughCasesInSwitch": true
     },
-    "include": ["src"]
+    "include": ["src/**/*.ts", "src/**/*.tsx"],
+    "exclude": ["src/project"]
 }

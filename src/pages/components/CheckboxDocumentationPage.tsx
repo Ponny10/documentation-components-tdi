@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import CheckBox from '@referenceComponent/CheckBox';
+import CheckBox from '../../project/src/components/CheckBox';
 
 const props = [
     ['name', 'string', 'Requerido', 'Nombre del input checkbox. Se declara como obligatorio en CheckboxProps.'],

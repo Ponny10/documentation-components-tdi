@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import { Input } from '@referenceComponent/Input';
+import { Input } from '../../project/src/components/Input';
 
 const props = [
     ['type', 'React.HTMLInputTypeAttribute', "'text'", 'Tipo HTML del input. radio y checkbox activan el diseño compacto de toggle.'],

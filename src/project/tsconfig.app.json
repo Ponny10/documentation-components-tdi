@@ -1,0 +1,42 @@
+{
+    "compilerOptions": {
+        "tsBuildInfoFile": "./.tsbuild/tsconfig.app.tsbuildinfo",
+        "target": "ES2022",
+        "useDefineForClassFields": true,
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "module": "ESNext",
+        "skipLibCheck": true,
+
+        /* Bundler mode */
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": true,
+        "moduleDetection": "force",
+        "noEmit": true,
+        "jsx": "react-jsx",
+
+        /* Linting */
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "erasableSyntaxOnly": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedSideEffectImports": true,
+
+        /* Paths */
+        "paths": {
+            "assets/*": ["./src/assets/*"],
+            "components/*": ["./src/components/*"],
+            "environment/*": ["./src/environment/*"],
+            "mocks/*": ["./src/mocks/*"],
+            "models/*": ["./src/models/*"],
+            "pages/*": ["./src/pages/*"],
+            "reducers/*": ["./src/reducers/*"],
+            "router/*": ["./src/router/*"],
+            "src/*": ["./src/*"],
+            "store/*": ["./src/store/*"],
+            "utils/*": ["./src/utils/*"]
+        }
+    },
+    "include": ["src"]
+}

@@ -1,4 +1,4 @@
-import { Divider } from '@referenceComponent/Divider';
+import { Divider } from '../../project/src/components/Divider';
 import { CodePreview } from '@components/CodePreview';
 
 const props = [

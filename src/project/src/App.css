@@ -1,0 +1,12 @@
+/* Modificación de estilos propios del calendario  */
+.rbc-date-cell {
+    padding-right: 0 !important;
+}
+
+.rbc-today {
+    background-color: #ccf8ca !important;
+}
+
+input::-ms-reveal {
+    display: none;
+}

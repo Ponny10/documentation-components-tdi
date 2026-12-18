@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import { TextArea } from '@referenceComponent/TextArea';
+import { TextArea } from '../../project/src/components/TextArea';
 
 const props = [
     ['label', 'string', '—', 'Etiqueta visible asociada al textarea mediante htmlFor e id.'],

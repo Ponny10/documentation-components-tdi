@@ -1,0 +1,218 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-base-50: #faf5f7;
+    --color-base-100: #f6edf1;
+    --color-base-150: #f2e4ea;
+    --color-base-200: #eddde3;
+    --color-base-250: #e8d0d8;
+    --color-base-300: #e0c1cd;
+    --color-base-350: #d3a7b7;
+    --color-base-400: #cc9aac;
+    --color-base-450: #b87b91;
+    --color-base-500: #a45e72;
+    --color-base-550: #965366;
+    --color-base-600: #8b4b5c;
+    --color-base-650: #7e434f;
+    --color-base-700: #74404c;
+    --color-base-800: #643a44;
+    --color-base-950: #3a1d24;
+
+    /* COLORS SUCCESS */
+    --color-success-50: #f1fcf2;
+    --color-success-100: #dff9e4;
+    --color-success-150: #c9f4d1;
+    --color-success-200: #c1f1cb;
+    --color-success-250: #a6eab4;
+    --color-success-300: #90e5a3;
+    --color-success-350: #78dd8c;
+    --color-success-400: #59cf74;
+    --color-success-450: #45c162;
+    --color-success-500: #32b550;
+    --color-success-550: #2da449;
+    --color-success-600: #28a645;
+    --color-success-650: #248f3d;
+    --color-success-700: #207534;
+    --color-success-800: #1e5d2d;
+    --color-success-950: #092a12;
+
+    --color-accent: oklch(77.464% 0.062 217.469);
+    --color-accent-hover: oklch(74% 0.07 217.469);
+    --color-accent-content: oklch(15.492% 0.012 217.469);
+    --color-neutral: oklch(45.229% 0.035 264.131);
+    --color-neutral-hover: oklch(41% 0.04 264.131);
+    --color-neutral-content: oklch(89.925% 0.016 262.749);
+    --color-info: oklch(69.207% 0.062 332.664);
+    --color-info-hover: oklch(65% 0.07 332.664);
+    --color-info-content: oklch(13.841% 0.012 332.664);
+    --color-success: oklch(76.827% 0.074 131.063);
+    --color-success-hover: oklch(73% 0.08 131.063);
+    --color-success-content: oklch(15.365% 0.014 131.063);
+    --color-warning: oklch(85.486% 0.089 84.093);
+    --color-warning-hover: oklch(82% 0.1 84.093);
+    --color-warning-content: oklch(17.097% 0.017 84.093);
+    --color-error: oklch(60.61% 0.12 15.341);
+    --color-error-hover: oklch(57% 0.13 15.341);
+    --color-error-content: oklch(12.122% 0.024 15.341);
+    --radius-selector: 1rem;
+    --radius-field: 0.25rem;
+    --radius-box: 0.5rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 0;
+    --noise: 0;
+}
+
+/* 
+@theme {
+    --color-base-100: oklch(95.127% 0.007 260.731);
+    --color-base-100-hover: oklch(93.5% 0.009 260.731);
+    --color-base-200: oklch(93.299% 0.01 261.788);
+    --color-base-200-hover: oklch(91.5% 0.012 261.788);
+    --color-base-300: oklch(89.925% 0.016 262.749);
+    --color-base-300-hover: oklch(87.5% 0.018 262.749);
+    --color-base-content: oklch(32.437% 0.022 264.182);
+    --color-primary: oklch(59.435% 0.077 254.027);
+    --color-primary-hover: oklch(56% 0.085 254.027);
+    --color-primary-content: oklch(11.887% 0.015 254.027);
+    --color-secondary: oklch(69.651% 0.059 248.687);
+    --color-secondary-hover: oklch(66% 0.065 248.687);
+    --color-secondary-content: oklch(13.93% 0.011 248.687);
+    --color-accent: oklch(77.464% 0.062 217.469);
+    --color-accent-hover: oklch(74% 0.07 217.469);
+    --color-accent-content: oklch(15.492% 0.012 217.469);
+    --color-neutral: oklch(45.229% 0.035 264.131);
+    --color-neutral-hover: oklch(41% 0.04 264.131);
+    --color-neutral-content: oklch(89.925% 0.016 262.749);
+    --color-info: oklch(69.207% 0.062 332.664);
+    --color-info-hover: oklch(65% 0.07 332.664);
+    --color-info-content: oklch(13.841% 0.012 332.664);
+    --color-success: oklch(76.827% 0.074 131.063);
+    --color-success-hover: oklch(73% 0.08 131.063);
+    --color-success-content: oklch(15.365% 0.014 131.063);
+    --color-warning: oklch(85.486% 0.089 84.093);
+    --color-warning-hover: oklch(82% 0.1 84.093);
+    --color-warning-content: oklch(17.097% 0.017 84.093);
+    --color-error: oklch(60.61% 0.12 15.341);
+    --color-error-hover: oklch(57% 0.13 15.341);
+    --color-error-content: oklch(12.122% 0.024 15.341);
+    --radius-selector: 1rem;
+    --radius-field: 0.25rem;
+    --radius-box: 0.5rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 0;
+    --noise: 0;
+} */
+@keyframes pulse-and-ping {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); /* azul */
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(59, 130, 246, 0); /* ping se desvanece */
+        opacity: 0.85;
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+        opacity: 1;
+    }
+}
+
+@keyframes status-filter-enter {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.status-filter-enter {
+    animation: status-filter-enter 220ms ease-out both;
+}
+
+/* Variables globales */
+
+:root {
+    --scrollbar-track: transparent;
+    --scrollbar-thumb: var(--color-base-300);
+    --scrollbar-thumb-hover: var(--color-base-400);
+}
+
+@layer base {
+    :where(*) {
+        scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+        scrollbar-width: thin;
+    }
+
+    @supports selector(::-webkit-scrollbar) {
+        :where(*) {
+            scrollbar-color: auto;
+            scrollbar-width: auto;
+        }
+    }
+
+    :where(*)::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+
+    :where(*)::-webkit-scrollbar-track {
+        background: var(--scrollbar-track);
+    }
+
+    :where(*)::-webkit-scrollbar-thumb {
+        background: var(--scrollbar-thumb);
+        background-clip: padding-box;
+        border: 2px solid transparent;
+        border-radius: 999px;
+    }
+
+    :where(*)::-webkit-scrollbar-thumb:hover {
+        background: var(--scrollbar-thumb-hover);
+    }
+}
+
+/* Estilos globales */
+* {
+    /* font-size: 12px; */
+}
+
+body {
+    background-color: white;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:
+        Roboto,
+        'Segoe UI',
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        'Helvetica Neue',
+        Arial,
+        'Noto Sans',
+        sans-serif,
+        'Apple Color Emoji',
+        'Segoe UI Emoji',
+        'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+.react-datepicker-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.pulse-and-ping {
+    animation: pulse-and-ping 1.5s var(--ease-snappy, ease-in-out) infinite;
+}

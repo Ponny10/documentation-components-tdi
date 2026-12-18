@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import SignaturePad from '@referenceComponent/SignaturePad/SignaturePad';
+import SignaturePad from '../../project/src/components/SignaturePad/SignaturePad';
 
 const props = [
     ['width', 'number', '—', 'Declarada en SignaturePadProps, pero actualmente no se usa para dimensionar el canvas. El ancho se adapta al contenedor.'],

@@ -1,4 +1,4 @@
-import { Text } from '@referenceComponent/Text';
+import { Text } from '../../project/src/components/Text';
 import { CodePreview } from '@components/CodePreview';
 
 const props = [

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import { Switch } from '@referenceComponent/Switch';
+import { Switch } from '../../project/src/components/Switch';
 
 const props = [
     ['enabled', 'boolean', 'false', 'Estado controlado del interruptor. El componente no mantiene estado interno.'],

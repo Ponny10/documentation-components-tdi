@@ -1,0 +1,154 @@
+{
+    "unidadClave": "20260006",
+    "volumenOriginal": 180,
+    "tieneFragmentacion": true,
+    "fragmentacion": {
+        "tree": {
+            "id": "20260006",
+            "clave": "20260006",
+            "volumen": 180,
+            "nivel": 0,
+            "esHoja": false,
+            "children": [
+                {
+                    "id": "20260006A",
+                    "clave": "20260006A",
+                    "volumen": 60,
+                    "nivel": 1,
+                    "esHoja": true,
+                    "children": []
+                },
+                {
+                    "id": "20260006AB",
+                    "clave": "20260006AB",
+                    "volumen": 60,
+                    "nivel": 1,
+                    "esHoja": false,
+                    "children": [
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABA",
+                            "clave": "20260006ABA",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        },
+                        {
+                            "id": "20260006ABB",
+                            "clave": "20260006ABB",
+                            "volumen": 30,
+                            "nivel": 2,
+                            "esHoja": true,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "20260006B",
+                    "clave": "20260006B",
+                    "volumen": 60,
+                    "nivel": 1,
+                    "esHoja": true,
+                    "children": []
+                }
+            ]
+        },
+        "totalFragmentacion": 180
+    }
+}
