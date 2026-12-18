@@ -1,6 +1,6 @@
 import { CalendarDays, Search, X } from 'lucide-react';
 import { CodePreview } from '@components/CodePreview';
-import { Section } from '@referenceComponent/Section';
+import { Section } from '../../project/src/components/Section';
 
 const props = [
     ['text', 'string', 'Requerido', 'Texto del encabezado, renderizado mediante el componente Text con estilos tipográficos propios.'],

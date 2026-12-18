@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown, ChevronRight, FileText, Folder, FolderOpen } from 'lucide-react';
 import { CodePreview } from '@components/CodePreview';
-import { TreeView } from '@referenceComponent/TreeView';
+import { TreeView } from '../../project/src/components/TreeView';
 
 type TreeNode = { id: string; label: string; children?: TreeNode[] };
 const fileTree: TreeNode[] = [

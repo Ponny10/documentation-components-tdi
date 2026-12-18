@@ -1,4 +1,4 @@
-import { Skeleton, SkeletonTable } from '@referenceComponent/Skeleton';
+import { Skeleton, SkeletonTable } from '../../project/src/components/Skeleton';
 import { CodePreview } from '@components/CodePreview';
 
 const props = [

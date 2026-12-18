@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 import { Check, Clock3, Filter, FlaskConical, X } from 'lucide-react';
 
-import { Badge } from '@referenceComponent/Badge';
+import { Badge } from '../../project/src/components/Badge';
 import { CodePreview } from '@components/CodePreview';
 
 const props = [

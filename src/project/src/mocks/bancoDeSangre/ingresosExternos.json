@@ -1,0 +1,106 @@
+{
+    "data": {
+        "info": {
+            "count": 2,
+            "pages": 1,
+            "currentPage": 1,
+            "pageSize": 10,
+            "next": "https://192.168.30.8:5020/api/IngresosExternosPS/Search?page=1&pageSize=10",
+            "prev": "https://192.168.30.8:5020/api/IngresosExternosPS/Search?page=1&pageSize=10"
+        },
+        "results": [
+            {
+                "ingresoExternoId": 3,
+                "clave": "0408260002",
+                "envia": "Externa",
+                "unidadMedicaFk": 1,
+                "comentarios": "Recepcion automatica de 1 bolsa(s) desde el orquestador.",
+                "egresoExternoPSFk": null,
+                "activa": true,
+                "totalBolsas": 1,
+                "detalles": [
+                    {
+                        "ingresoExternoDetalleId": 3,
+                        "ingresoExternoFk": 3,
+                        "ingresoExterno": "0408260002",
+                        "unidadMedicaOrigenFk": 1,
+                        "unidadMedicaOrigen": "010101012151 - HGZ 1 Aguascalientes",
+                        "bolsaFk": 5295,
+                        "ingresoFk": 14593,
+                        "bolsaClaveOrigen": "2600050",
+                        "ingresoClaveOrigen": "452600160",
+                        "unidad": "2600053",
+                        "grupoSanguineoFk": 8,
+                        "grupoSanguineo": "O",
+                        "grupoRhFk": 2,
+                        "grupoRh": "NEG",
+                        "fechaExt": "2026-08-03T10:23:38.7",
+                        "ingreso": "452600185",
+                        "activa": true,
+                        "usuarioCreoFk": 1,
+                        "usuarioCreo": null,
+                        "fechaCreo": "2026-08-04T16:57:40.157",
+                        "usuarioModificoFk": null,
+                        "usuarioModifico": null,
+                        "fechaModifico": null
+                    }
+                ],
+                "usuarioCreoFk": 1,
+                "usuarioCreo": null,
+                "fechaCreo": "2026-08-04T16:57:39.523",
+                "usuarioModificoFk": null,
+                "usuarioModifico": null,
+                "fechaModifico": null
+            },
+            {
+                "ingresoExternoId": 2,
+                "clave": "0408260001",
+                "envia": "UnidadMedica 2",
+                "unidadMedicaFk": 1,
+                "comentarios": "Recepcion automatica de 1 bolsa(s) desde el orquestador.",
+                "egresoExternoPSFk": null,
+                "activa": true,
+                "totalBolsas": 1,
+                "detalles": [
+                    {
+                        "ingresoExternoDetalleId": 2,
+                        "ingresoExternoFk": 2,
+                        "ingresoExterno": "0408260001",
+                        "unidadMedicaOrigenFk": 2,
+                        "unidadMedicaOrigen": "010106252110 - UMF 1 Aguascalientes",
+                        "bolsaFk": 5294,
+                        "ingresoFk": 14592,
+                        "bolsaClaveOrigen": "2600053",
+                        "ingresoClaveOrigen": "452600162",
+                        "unidad": "2600052",
+                        "grupoSanguineoFk": 8,
+                        "grupoSanguineo": "O",
+                        "grupoRhFk": 2,
+                        "grupoRh": "NEG",
+                        "fechaExt": "2026-08-03T11:31:05.817",
+                        "ingreso": "452600184",
+                        "activa": true,
+                        "usuarioCreoFk": 1,
+                        "usuarioCreo": null,
+                        "fechaCreo": "2026-08-04T15:34:08.75",
+                        "usuarioModificoFk": null,
+                        "usuarioModifico": null,
+                        "fechaModifico": null
+                    }
+                ],
+                "usuarioCreoFk": 1,
+                "usuarioCreo": null,
+                "fechaCreo": "2026-08-04T15:34:08.297",
+                "usuarioModificoFk": null,
+                "usuarioModifico": null,
+                "fechaModifico": null
+            }
+        ]
+    },
+    "metadata": {
+        "vista": {
+            "id": 175,
+            "nombre": "IngresosExternosPS"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-import { Image } from '@referenceComponent/Image';
+import { Image } from '../../project/src/components/Image';
 import { CodePreview } from '@components/CodePreview';
 
 const props = [

@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { CodePreview } from '@components/CodePreview';
-import { Video } from '@referenceComponent/Video';
+import { Video } from '../../project/src/components/Video';
 
 const sampleVideo = 'https://videos.pexels.com/video-files/2516162/2516162-hd_1920_1080_24fps.mp4';
 
